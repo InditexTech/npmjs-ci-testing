@@ -23,7 +23,7 @@
   "creation_year": 2026,
   "integrity": {
     "algorithm": "hmac-sha256",
-    "signature": "bb216cf28d352ed2e1ad306ee4564a185b72d6640fdcab2f700a12d07f7296cc"
+    "signature": "07a046cd6551ce2ba19e70be00283a52cabd0da785bf3b92e066b92b3f3042ec"
   },
   "managed_by": "InditexTech CI governance",
   "managed_paths": {
@@ -32,7 +32,7 @@
     ".github/ISSUE_TEMPLATE/3-other.yml": "5a839b39a98704036210dee498146f51bd5a6c057228685680e02004ff063a9a",
     ".github/ISSUE_TEMPLATE/config.yml": "10e5dee4d49aa9e7792ceb4c986160c61f95da1ba00a64bf06e5f1f636cd17ec",
     ".github/PULL_REQUEST_TEMPLATE.md": "23a0b0ac79a9020ccac9c013582a01f86e2df2ae7f914673583b9a3368313041",
-    ".github/dependabot.yml": "520c22a63529afaf90930aa761598d73b7952632341d033bc6722f580094a5b6",
+    ".github/dependabot.yml": "1d5e736e769807699e18206adbd40641629b746851922ceb97c530b4ecb07278",
     ".github/inditextech-ci-node.json": "96b4751c753113abba782d5c35efcb1115fbead51c9f26c1fb658957b3c3e230",
     ".github/workflows/code-npm_node-PR_verify.yml": "2d4430d765f4a7539ae64fc75cb8254cc09fdcaa7a2a805faada3865887262ce",
     ".github/workflows/code-npm_node-publish-release-and-snapshot.yml": "89ae013a36246929fa83148350885afb955f4a0c879f82c822ba08aea7c05c23",
@@ -40,6 +40,10 @@
     ".github/workflows/code-npm_node-sonarcloud-analysis.yml": "1b2fbb6a78829ff520a85fdb6180b3740c9890f581def26660462458764b4a14",
     ".github/workflows/code-release_preview.yml": "42aa7ba011087bb63076e0fe3f83ab64c6d578fa724c835fc00ba93dc836e631",
     ".github/workflows/codeql.yml": "79210d136425cc67b83c8375cbd076a8644d07932ba79cedd211630dfd8883cf",
+    ".github/workflows/malware-pr-review.lock.yml": "ee27348b55b852e72c2dca57b237a476fc2c6daebd5e44f58849985a57aecfd0",
+    ".github/workflows/malware-pr-review.lock.yml.license": "a35d027a7fd21fb65feaf1d450b2652177bef15b5a92457630897e7b3551962c",
+    ".github/workflows/malware-pr-review.md": "e82e3fc8c91ba985c3ad14bb01ed2ef488bdb4d7eb840984484c43ff52e5b3c1",
+    ".github/workflows/malware-pr-review.md.license": "a35d027a7fd21fb65feaf1d450b2652177bef15b5a92457630897e7b3551962c",
     ".github/workflows/pr-verify.yml": "5628d1d93c09cb761602fcfc3857c325e2dc542cadc159a1edad58d1818d0de0",
     ".github/workflows/push-verify.yml": "643f6905fa30284af4a2eabac752293b2e785a5e82449bb6d97950624386829c",
     ".github/workflows/scorecard-analysis.yml": "b45c2a0f87801796cefb4363d9f1414891b0734bc07de3f50d4a880e22faea10",
@@ -61,7 +65,7 @@
   "retained_paths": {},
   "schema_version": 2,
   "source_digests": {
-    "base": "4b2a5ab3b0f592f4ac69c72ed35be280b8a2aa483634fa84b6bcfbc1d1d7ce92",
+    "base": "ef381783ba28721e59801052e3a115fcd0422ea119c4272915e4136b6334d4cb",
     "node": "cb280fde7060a6fd55748e903e3c38e54eb9275804566f30cda61a8eed6ec0a1"
   }
 }
